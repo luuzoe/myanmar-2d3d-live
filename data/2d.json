@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-11-30T09:51:36.872030+06:30",
+ "updated_at": "2026-11-30T09:56:33.762392+06:30",
  "market": {
   "open": true,
-  "set_now": 1458.38,
-  "set_time": "2026-11-30T09:36:22+06:30"
+  "set_now": 1462.47,
+  "set_time": "2026-11-30T09:41:22+06:30"
  },
  "next_draw": {
   "session": "morning",
@@ -13,15 +13,15 @@
  "today": {
   "date": "2026-11-30",
   "morning": {
-   "set": 1458.38,
-   "number": "83",
-   "time": "09:36",
+   "set": 1462.47,
+   "number": "24",
+   "time": "09:41",
    "status": "live"
   },
   "evening": {
-   "set": 1458.38,
-   "number": "83",
-   "time": "09:36",
+   "set": 1462.47,
+   "number": "24",
+   "time": "09:41",
    "status": "live"
   }
  },
@@ -29,15 +29,15 @@
   {
    "date": "2026-11-30",
    "morning": {
-    "set": 1458.38,
-    "number": "83",
-    "time": "09:36",
+    "set": 1462.47,
+    "number": "24",
+    "time": "09:41",
     "status": "live"
    },
    "evening": {
-    "set": 1458.38,
-    "number": "83",
-    "time": "09:36",
+    "set": 1462.47,
+    "number": "24",
+    "time": "09:41",
     "status": "live"
    }
   },
