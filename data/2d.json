@@ -1,21 +1,46 @@
 {
- "updated_at": "2026-12-10T12:11:33.768102+06:30",
+ "updated_at": "2026-12-10T12:16:35.630101+06:30",
  "market": {
   "open": false,
   "set_now": 1455.44,
   "set_time": "2026-12-09T16:00:00+06:30"
  },
  "next_draw": {
-  "session": "evening",
-  "at": "2026-12-10T16:30:00+06:30",
-  "label": "ညနေပိုင်း 16:30"
+  "session": "morning",
+  "at": "2026-12-11T12:01:00+06:30",
+  "label": "မနက်ပိုင်း 12:01"
  },
  "today": {
   "date": "2026-12-10",
-  "morning": null,
-  "evening": null
+  "morning": {
+   "set": null,
+   "number": null,
+   "time": null,
+   "status": "holiday"
+  },
+  "evening": {
+   "set": null,
+   "number": null,
+   "time": null,
+   "status": "holiday"
+  }
  },
  "history": [
+  {
+   "date": "2026-12-10",
+   "morning": {
+    "set": null,
+    "number": null,
+    "time": null,
+    "status": "holiday"
+   },
+   "evening": {
+    "set": null,
+    "number": null,
+    "time": null,
+    "status": "holiday"
+   }
+  },
   {
    "date": "2026-12-09",
    "morning": {
