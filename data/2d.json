@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-28T15:26:35.436139+06:30",
+ "updated_at": "2026-12-28T15:34:30.678547+06:30",
  "market": {
   "open": true,
-  "set_now": 1465.51,
-  "set_time": "2026-12-28T15:11:33+06:30"
+  "set_now": 1466.74,
+  "set_time": "2026-12-28T15:19:31+06:30"
  },
  "next_draw": {
   "session": "evening",
@@ -19,9 +19,9 @@
    "status": "final"
   },
   "evening": {
-   "set": 1465.51,
-   "number": "55",
-   "time": "15:11",
+   "set": 1466.74,
+   "number": "67",
+   "time": "15:19",
    "status": "live"
   }
  },
@@ -35,9 +35,9 @@
     "status": "final"
    },
    "evening": {
-    "set": 1465.51,
-    "number": "55",
-    "time": "15:11",
+    "set": 1466.74,
+    "number": "67",
+    "time": "15:19",
     "status": "live"
    }
   },
