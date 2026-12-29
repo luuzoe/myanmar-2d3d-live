@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T16:47:16.229541+06:30",
+ "updated_at": "2026-12-30T00:03:15.241586+06:30",
  "market": {
   "open": false,
   "set_now": 1485.83,
@@ -11,19 +11,9 @@
   "label": "မနက်ပိုင်း 12:01"
  },
  "today": {
-  "date": "2026-12-29",
-  "morning": {
-   "set": 1484.52,
-   "number": "45",
-   "time": "12:00",
-   "status": "final"
-  },
-  "evening": {
-   "set": 1485.83,
-   "number": "58",
-   "time": "16:00",
-   "status": "final"
-  }
+  "date": "2026-12-30",
+  "morning": null,
+  "evening": null
  },
  "history": [
   {
