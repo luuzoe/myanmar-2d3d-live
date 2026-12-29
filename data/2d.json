@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T16:34:30.480428+06:30",
+ "updated_at": "2026-12-29T16:47:16.229541+06:30",
  "market": {
   "open": false,
   "set_now": 1485.83,
@@ -22,7 +22,7 @@
    "set": 1485.83,
    "number": "58",
    "time": "16:00",
-   "status": "live"
+   "status": "final"
   }
  },
  "history": [
@@ -38,7 +38,7 @@
     "set": 1485.83,
     "number": "58",
     "time": "16:00",
-    "status": "live"
+    "status": "final"
    }
   },
   {
