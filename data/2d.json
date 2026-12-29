@@ -1,27 +1,27 @@
 {
- "updated_at": "2026-12-29T11:58:15.762752+06:30",
+ "updated_at": "2026-12-29T12:03:16.029719+06:30",
  "market": {
   "open": true,
-  "set_now": 1487.6,
-  "set_time": "2026-12-29T11:43:11+06:30"
+  "set_now": 1486.31,
+  "set_time": "2026-12-29T11:48:14+06:30"
  },
  "next_draw": {
-  "session": "morning",
-  "at": "2026-12-29T12:01:00+06:30",
-  "label": "မနက်ပိုင်း 12:01"
+  "session": "evening",
+  "at": "2026-12-29T16:30:00+06:30",
+  "label": "ညနေပိုင်း 16:30"
  },
  "today": {
   "date": "2026-12-29",
   "morning": {
-   "set": 1487.6,
-   "number": "76",
-   "time": "11:43",
+   "set": 1486.31,
+   "number": "63",
+   "time": "11:48",
    "status": "live"
   },
   "evening": {
-   "set": 1487.6,
-   "number": "76",
-   "time": "11:43",
+   "set": 1486.31,
+   "number": "63",
+   "time": "11:48",
    "status": "live"
   }
  },
@@ -29,15 +29,15 @@
   {
    "date": "2026-12-29",
    "morning": {
-    "set": 1487.6,
-    "number": "76",
-    "time": "11:43",
+    "set": 1486.31,
+    "number": "63",
+    "time": "11:48",
     "status": "live"
    },
    "evening": {
-    "set": 1487.6,
-    "number": "76",
-    "time": "11:43",
+    "set": 1486.31,
+    "number": "63",
+    "time": "11:48",
     "status": "live"
    }
   },
