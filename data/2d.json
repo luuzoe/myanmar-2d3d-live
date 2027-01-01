@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T12:36:30.188136+06:30",
+ "updated_at": "2027-01-02T00:03:15.606383+06:30",
  "market": {
   "open": false,
   "set_now": 1487.13,
@@ -11,19 +11,9 @@
   "label": "မနက်ပိုင်း 12:01"
  },
  "today": {
-  "date": "2027-01-01",
-  "morning": {
-   "set": null,
-   "number": null,
-   "time": null,
-   "status": "holiday"
-  },
-  "evening": {
-   "set": null,
-   "number": null,
-   "time": null,
-   "status": "holiday"
-  }
+  "date": "2027-01-02",
+  "morning": null,
+  "evening": null
  },
  "history": [
   {
